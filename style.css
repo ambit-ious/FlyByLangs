@@ -1,0 +1,456 @@
+/* =========================
+   Google Font
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* =========================
+   Variables
+========================= */
+:root{
+    --primary:#0B3D91;
+    --secondary:#D4AF37;
+    --dark:#081B3A;
+    --light:#F8F9FC;
+    --text:#222;
+    --white:#fff;
+
+    --shadow:0 10px 30px rgba(0,0,0,.1);
+    --radius:18px;
+}
+
+body.dark{
+    --light:#111827;
+    --text:#ffffff;
+    --white:#1f2937;
+    --shadow:0 10px 30px rgba(255,255,255,.08);
+}
+
+/* =========================
+   Reset
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--light);
+    color:var(--text);
+    transition:.4s;
+    overflow-x:hidden;
+}
+
+/* =========================
+   Navbar
+========================= */
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+    background:rgba(11,61,145,.95);
+    backdrop-filter:blur(10px);
+}
+
+nav h2{
+    color:white;
+    font-size:1.5rem;
+}
+
+.links{
+    display:flex;
+    gap:25px;
+}
+
+.links a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+.links a:hover{
+    color:var(--secondary);
+}
+
+#themeBtn{
+    border:none;
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:18px;
+}
+
+/* =========================
+   Hero Section
+========================= */
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    padding:100px 20px;
+
+    background:
+    linear-gradient(rgba(0,0,0,.5),
+    rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=2070");
+
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+    background:var(--secondary);
+    color:black;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* =========================
+   Sections
+========================= */
+section{
+    padding:100px 8%;
+}
+
+section h2{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:50px;
+    color:var(--primary);
+}
+
+/* =========================
+   About
+========================= */
+#about p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.9;
+    font-size:1.1rem;
+}
+
+/* =========================
+   Timeline
+========================= */
+#timeline{
+    background:rgba(11,61,145,.04);
+}
+
+.card{
+    background:var(--white);
+    padding:25px;
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* =========================
+   Stats
+========================= */
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.stats div{
+    background:var(--white);
+    padding:35px;
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+}
+
+.stats h3{
+    color:var(--secondary);
+    font-size:3rem;
+}
+
+/* =========================
+   Winners
+========================= */
+.grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+}
+
+.winner{
+    background:var(--white);
+    border-radius:var(--radius);
+    padding:35px;
+    box-shadow:var(--shadow);
+
+    transition:.4s;
+    cursor:pointer;
+}
+
+.winner:hover{
+    transform:translateY(-12px);
+}
+
+.winner:nth-child(1){
+    border-top:5px solid gold;
+}
+
+.winner:nth-child(2){
+    border-top:5px solid silver;
+}
+
+.winner:nth-child(3){
+    border-top:5px solid #CD7F32;
+}
+
+/* =========================
+   Gallery
+========================= */
+.placeholder{
+    height:250px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:var(--radius);
+
+    background:
+    linear-gradient(
+    135deg,
+    var(--primary),
+    var(--secondary));
+
+    color:white;
+    font-size:1.3rem;
+    font-weight:600;
+}
+
+/* =========================
+   Judges
+========================= */
+#judges .card{
+    text-align:center;
+}
+
+/* =========================
+   Contact
+========================= */
+#contact{
+    background:rgba(11,61,145,.05);
+}
+
+input,
+textarea{
+    width:100%;
+    max-width:700px;
+
+    display:block;
+    margin:15px auto;
+
+    padding:18px;
+
+    border:none;
+    border-radius:12px;
+
+    background:var(--white);
+    color:var(--text);
+
+    box-shadow:var(--shadow);
+}
+
+textarea{
+    height:180px;
+    resize:none;
+}
+
+#contact button{
+    display:block;
+    margin:auto;
+    border:none;
+    cursor:pointer;
+}
+
+/* =========================
+   Back To Top
+========================= */
+#topBtn{
+    position:fixed;
+
+    right:20px;
+    bottom:20px;
+
+    width:55px;
+    height:55px;
+
+    border:none;
+    border-radius:50%;
+
+    background:var(--secondary);
+    font-size:20px;
+
+    cursor:pointer;
+
+    box-shadow:var(--shadow);
+
+    transition:.3s;
+}
+
+#topBtn:hover{
+    transform:scale(1.1);
+}
+
+/* =========================
+   Animations
+========================= */
+.hero h1{
+    animation:slideDown 1s ease;
+}
+
+.hero p{
+    animation:fadeUp 1.3s ease;
+}
+
+.btn{
+    animation:fadeUp 1.6s ease;
+}
+
+@keyframes slideDown{
+    from{
+        opacity:0;
+        transform:translateY(-60px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+   Responsive
+========================= */
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .hero p{
+        font-size:1rem;
+    }
+
+    section h2{
+        font-size:2rem;
+    }
+}
+.links a.active{
+    color:#D4AF37;
+    font-weight:700;
+}
+.menu-btn{
+    display:none;
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    nav{
+        flex-direction:row;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    nav .links{
+        position:absolute;
+        top:100%;
+        left:0;
+
+        width:100%;
+
+        background:var(--primary);
+
+        flex-direction:column;
+        align-items:center;
+
+        gap:20px;
+
+        padding:20px;
+
+        display:none;
+    }
+
+    .links.active{
+        display:flex;
+    }
+}
